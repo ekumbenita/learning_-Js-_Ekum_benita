@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+.main{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    width: 1200px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    height: 90vh;
+    background: rgb(192, 224, 236);
+    margin-top: 30px;
+}
+.container{
+    width: 450px;
+    height: 50vh;
+    display: flex;
+    align-self: center;
+    border: none;
+    margin-top: 40px;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+.first{
+    width: 50%;
+    height: 100%;
+    background: rgb(43, 0, 143);
+    text-align: center;
+    display: block;
+    border-radius: 15px;
+}
+.second{
+    width: 50%;
+    height: 100%;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    text-align: center;
+    background: transparent;
+    display: block;
+}
+
+.first h3{
+    margin: 10px;
+    margin-top: 20px;
+    display: block;
+    font-weight: lighter;
+    color: #fff;
+}
+.first .progress{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    display: block;
+    /* Fading background with a darker top */
+    background: radial-gradient(circle at 50% 35%, rgb(43, 0, 143) 40%, rgb(52, 90, 196) 70%, rgb(127, 27, 209) 100%);
+    align-self: center;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+.first .progress p{
+    font-size: 45px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    color: #fff;
+}
+.progress h6{
+    font-size: 9px;
+    color: #fff;
+    font-weight: lighter;
+}
+.first h2{
+    color: #fff;
+    margin-top: 20px;
+    font-weight: lighter;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.first p{
+    margin-top: 15px;
+    color: #fff;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: lighter;
+    font-size: 13px;
+}
+.second h3{
+    margin: 10px;
+    margin-top: 20px;
+    display: flex;
+    margin-left: 25px;
+    color: #000;
+}
+
+.second .scores{
+    display: block;
+    gap: 20px;
+    width: 80%;
+    height: auto;
+    background: transparent;
+    margin-left: 20px;
+}
+.bar{
+    width: 100%;
+    height: 40px;
+    background: rgb(255, 238, 238);
+    display: flex;
+    justify-content: space-between;
+    border-radius: 5px;
+    margin-top: 13px;
+}
+
+.bar  span{
+    display: flex;
+    margin-top: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 12px;
+    color: red;
+}
+.bar span span{
+    margin: 2px;
+}
+
+.bar  span img{
+    width: 15px;
+    height: 15px;
+    margin: 1px;
+    margin-left: 5px;
+}
+
+.bar .rate{
+    margin-top: 13px;
+    display: block;
+    color: #000;
+    margin-right: 6px;
+}
+
+.bar1{
+    background: rgb(254, 255, 213);
+    color: yellow;
+}
+
+.bar2{
+    background: rgb(243, 255, 237);
+    color: green;
+}
+
+.bar3{
+    background: rgb(234, 233, 240);
+    color: rgb(22, 23, 49);
+}
+button{
+    width: 100%;
+    height: 35px;
+    background: rgb(46, 46, 48);
+    color: #fff;
+    justify-content: space-between;
+    border-radius: 5px;
+    margin-top: 13px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    outline: none;
+}

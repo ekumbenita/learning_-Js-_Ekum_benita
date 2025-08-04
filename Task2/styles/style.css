@@ -1,0 +1,108 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background: #fff;
+  text-align: center;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  align-content: center;
+  align-self: center;
+  margin-top: 20px;
+  background: hsl(47, 88%, 63%);
+  width: 80%;
+  height: 95vh;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+.container .holder{
+  width: 30%;
+  height: 85vh;
+  background: hsl(0, 0%, 100%);
+  border: 1px solid #000;
+  border-radius: 20px;
+  box-shadow: 4px 4px 4px rgb(0, 0, 0);
+}
+.container .holder .image{
+  width: 95%;
+  height: 200px;
+  text-align: center;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  display: flex;
+  border-radius: 20px;
+  margin-top: 10px;
+  margin-left: 8px;
+  align-self: center;
+}
+.container .holder .image img{
+  width: 100%;
+  border-radius: 20px;
+  height: 100%;
+}
+.container .holder .handler{
+   width: 95%;
+  height: 30px;
+  display: flex;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+.container .holder .handler button{
+  width: 80px;
+  height: 100%;
+  border-radius: 3px;
+  border: none;
+  outline: none;
+  font-weight: bold;
+  background: hsl(47, 88%, 63%);
+}
+.container .holder span{
+  margin-top: 20px;
+  margin-left: 10px;
+  display: flex;
+  font-weight: 600;
+}
+.container .holder h2{
+  display: flex;
+  margin-top: 25px;
+  margin-left: 10px;
+  color: hsl(0, 0%, 7%);
+}
+.container .holder p{
+  display: block;
+  margin-top: 25px;
+  gap: 5px;
+  color: hsl(0, 0%, 42%);
+  line-height: 10px;
+}
+.container .holder p span{
+  display: flex;
+  margin-left: 10px;
+  font-weight: 300;
+}
+.container .holder .publisher{
+  display: flex;
+  margin-top: 25px;
+  margin-left: 10px;
+}
+.publisher img{
+  width: 40px;
+  height: 40px;
+  margin-top: 5px;
+  border-radius: 50%;
+  display: flex;
+}
+.publisher span{
+  display: flex;
+}

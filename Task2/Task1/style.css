@@ -1,0 +1,148 @@
+/*<style>*/
+        body{
+            background: #fff;
+            color: rgb(0, 0, 0);
+            text-align: center;
+            margin: 0;
+            padding: 5px;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .right{
+          display: none;
+          width: 50%;
+          /* height: 300px; */
+          /* background-image: url(./assets/image-header-desktop.jpg); */
+          /* background-size: cover; */
+          /* background-position: center; */
+          /* background-repeat: no-repeat; */
+          /* width: 50%; */
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          text-align: center;
+          font-size: 25px;
+          color: #ffffffff;
+          /* border-top-right-radius: 5px;
+          border-bottom-right-radius: 5px; */
+        }
+        
+        .holder{
+          width: 100%;
+          max-width: 700px;
+          /* height: 500px; */
+          background: hsl(233, 47%, 7%);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin: 0 auto;
+          padding: 10px;
+        }
+
+
+        .submit{
+            width: 100%;
+            height:fit-content;
+            background: transparent;
+            border: none;
+            /* margin-right: 20px; */
+            box-shadow: 0 0 10px;
+            background: hsl(244, 37%, 16%);
+            display: flex;
+            border-radius: 5px;
+            /* margin-top: 10px; */
+        }
+
+
+
+        .submit form{
+            width: 100%;
+            height: auto;
+            color: #fff;
+            padding: 10px;
+        }
+        
+        .submit form h1{
+          font-size: 25px;
+          padding: 10px;
+          font-family: "Inter", sans-serif;
+          font-weight: 700;
+          color: hsl(0, 0%, 100%);
+          /* margin-right: 50px; */
+          /* display: block; */
+          /* margin-top: 40px; */
+        }
+        
+        .submit form h1 span{
+          color: hsl(277, 64%, 61%);
+        }
+        
+        .submit form p{
+          /* display: block; */
+          color: hsla(0, 0%, 100%, 0.75);
+          font-family: "Lexend Deca", sans-serif;
+          font-size: 15px;
+          font-weight: 400;
+          text-align: center;
+        }
+        
+        .submit form .level{
+          width: 100%;
+          /* background-color: aqua; */
+          /* padding: 25px; */
+          /* justify-content: space-between; */
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 15px;
+          margin-top: 20px;
+        }
+        
+        .submit form .level span{
+          /* margin-right: 20px; */
+          font-size: 16px;
+          color: hsla(0, 0%, 100%, 0.6);
+        }
+        
+        .submit form .level span b{
+          /* margin-right: 25px; */
+          font-size: 18px;
+          color: #fff;
+        }
+
+        .submit .left{
+            background: linear-gradient(to bottom, hsla(277, 64%, 61%, 0.582), hsla(277, 67%, 61%, 0.541)), url(./assets/image-header-desktop.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            width: 50%;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            /* font-size: 25px; */
+            color: #ffffffff;
+            border-top-right-radius: 5px;
+            border-bottom-right-radius: 5px;
+        }
+
+        @media (max-width: 500px) {
+            .submit{
+              flex-direction: column-reverse;
+            }
+
+            .submit .left{
+              width: 100%;
+            }
+
+            .submit .right{
+              width: 100%;
+            }
+        }

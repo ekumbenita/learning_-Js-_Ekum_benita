@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="holder1">
+         <h1>click on shape to calculate area</h1>
+    <button id="show">circle</button>
+    <button id="showsquare">square</button>
+    <button id="showrec">rectangle</button>
+    <button id="showtr">triangle</button>
+    </div>
+   
+<div class="holder2">
+            <div class="circle" style="display: none; margin: 10px;">
+            <input type="text" id="radius" placeholder="enter your radius">
+            <p id="area"></p>
+            <button type="submit" onclick="circleArea()">Calculate Circle Area</button>
+        </div><br><br>
+
+        <div class="square" style="display: none; margin: 10px;">
+            <input type="text" id="side" placeholder="enter the value of side">
+            <p id="area1"></p>
+            <button type="submit" onclick="squareArea()">Calculate Square Area</button>
+        </div><br><br>
+
+        <div class="rec" style="display: none; margin: 10px;">
+            <input type="text" id="length" placeholder="enter the value of length">
+            <input type="text" id="width" placeholder="enter the value of width">
+            <p id="area2"></p>
+            <button type="submit" onclick="rectangleArea()">Calculate rectangle area</button>
+        </div><br><br>
+
+        <div class="tri" style="display: none; margin: 10px;">
+            <input type="text" id="base" placeholder="enter the value of base">
+            <input type="text" id="height" placeholder="enter the value of height">
+            <p id="area3"></p>
+            <button type="submit" onclick="triangleArea()">Calculate triangle area</button>
+        </div><br><br>
+</div>
+
+
+
+
+
+    <script>
+            document.getElementById('show').addEventListener('click', function() {
+                document.getElementsByClassName('circle')[0].style.display = 'block';
+            });
+
+            document.getElementById('showsquare').addEventListener('click', function() {
+                document.getElementsByClassName('square')[0].style.display = 'block';
+            });
+
+            document.getElementById('showrec').addEventListener('click', function() {
+                document.getElementsByClassName('rec')[0].style.display = 'block';
+            });
+
+            document.getElementById('showtr').addEventListener('click', function() {
+                document.getElementsByClassName('tri')[0].style.display = 'block';
+            });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        function circleArea(){
+            const radius=document.getElementById('radius');
+            const area=document.getElementById('area');
+            area.innerHTML=`area of circle is ${Math.floor(1+Math.PI*radius.value*radius.value)}`;
+        }
+        //square area
+        function squareArea(){
+            const side=document.getElementById('side');
+            const area=document.getElementById('area1');
+            area.innerHTML=`area of square is: ${side.value*side.value}`;
+        }
+
+        //rectangle area
+        function rectangleArea(){
+            const length=document.getElementById('length');
+            const width=document.getElementById('width');
+            const area=document.getElementById('area2');
+            area.innerHTML=`area of rectangle is: ${length.value*width.value}`;
+        }
+
+        //triangle area
+        function triangleArea(){
+            const base=document.getElementById('base');
+            const height=document.getElementById('height');
+            const area=document.getElementById('area3');
+            area.innerHTML=`area of triangle is: ${0.5*base.value*height.value}`;
+        }
+    </script>   
+</body>
+</html>
