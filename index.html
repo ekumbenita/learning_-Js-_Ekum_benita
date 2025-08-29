@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Blog Fetcher</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      background: #f5f7fa;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 2rem;
+      color: #222;
+    }
+    #posts {
+      display: flex;
+      flex-direction: row;
+      gap: 1.5rem;
+    }
+    article {
+      background: #fff;
+      padding: 1rem 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgb(0 0 0 / 0.1);
+      transition: box-shadow 0.3s ease;
+    }
+    article:hover {
+      box-shadow: 0 6px 15px rgb(0 0 0 / 0.15);
+    }
+    h2 {
+      margin: 0 0 0.5rem 0;
+      font-size: 1.25rem;
+      color: #0077cc;
+    }
+    p {
+      margin: 0;
+      line-height: 1.5;
+      color: #555;
+    }
+    #error {
+      color: red;
+      text-align: center;
+      font-weight: bold;
+      margin-top: 2rem;
+    }
+
+    @media(max-width:720px){
+      body{
+        position: relative;
+      }
+      h1{
+        font-size: 40px;
+        text-align: center;
+      }
+
+      #posts{
+        flex-direction: column;
+        padding: 60px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Latest Blog Posts</h1>
+  <div id="posts">Loading posts...</div>
+  <div id="error"></div>
+
+  <script>
+    const apiUrl = 'https://jsonplaceholder.typicode.com/posts?_limit=5';
+    const postsDiv = document.getElementById('posts');
+    const errorDiv = document.getElementById('error');
+
+    fetch(apiUrl)
+      .then(response => {
+        if (!response.ok) throw new Error('Network response was not ok');
+        return response.json();
+      })
+      .then(posts => {
+        postsDiv.innerHTML = ''; // clear loading text
+
+        posts.forEach(post => {
+          const article = document.createElement('article');
+          article.innerHTML = `
+            <h2>${post.title}</h2>
+            <p>${post.body}</p>
+          `;
+          postsDiv.appendChild(article);
+        });
+      })
+      .catch(error => {
+        postsDiv.innerHTML = ''; // clear loading text
+        errorDiv.textContent = `Error loading posts: ${error.message}`;
+        console.error('Fetch error:', error);
+      });
+  </script>
+</body>
+</html>
